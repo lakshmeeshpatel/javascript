@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <script>
+let running = true ;
+
+let minNum = 50 ;
+let maxNum = 100 ;
+
+let generatedNumber  = Math.floor(Math.random() * (maxNum - minNum + 1))+ minNum ;
+
+let userGuess  ;
+let attempts  = 0 ;
+
+
+
+
+console.log(generatedNumber);
+while(running){
+userGuess = Number(window.prompt(`Guess the number between ${minNum} and ${maxNum}`))
+
+
+if(userGuess > maxNum || userGuess < minNum || userGuess < 0 || userGuess === null  || userGuess === NaN) {
+window.alert("You have either entered a number greater than minimum or maximum or null please gues again ")
+}
+
+else if(userGuess < generatedNumber){
+    attempts++
+    window.alert("You have  guessed lesser please try again")
+}
+
+else if(userGuess > generatedNumber){
+    attempts++
+    window.alert("You have guessed highed number")
+}
+
+else if(userGuess === generatedNumber){
+    attempts ++
+    window.alert(`Congratulations you have guessed the right number in ${attempts}`)
+    running = false;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

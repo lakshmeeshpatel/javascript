@@ -60,3 +60,14 @@ let userName = userMail.slice(0, userMail.indexOf("@"));
 console.log(userName);
 
 
+
+// capitalize the initial letter and smallcase for rest
+
+
+let name2 = "   JohnathanBaGh   ";
+let newName = name2.trim().charAt(0).toUpperCase() + name2.trim().slice(1).toLowerCase();
+
+console.log(newName);
+
+
+
